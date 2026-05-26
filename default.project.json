@@ -1,0 +1,38 @@
+{
+  "name": "adventure-inventory",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Packages": {
+        "$path": "Packages"
+      },
+      "Shared": {
+        "$path": "src/Shared"
+      },
+      "Client": {
+        "$path": "src/Client"
+      },
+      "CraftsmanConfig": {
+        "$path": "src/CraftsmanConfig.luau"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/Server"
+      },
+      "Bootstrap": {
+          "$path": "src/Bootstrap.server.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Bootstrap": {
+          "$path": "src/Bootstrap.client.luau"
+        }
+      }
+    }
+  }
+}
